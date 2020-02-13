@@ -4,4 +4,6 @@
 * Got "Could not read from remote repository" error.
 * Created a new SSH key with these instructions: https://adamdehaven.com/blog/how-to-generate-an-ssh-key-and-add-your-public-key-to-the-server-for-authentication/
 * Loaded the new SSH key to GitHub with these instructions: https://help.github.com/en/enterprise/2.15/user/articles/adding-a-new-ssh-key-to-your-github-account
-* Added files with 'git status', 'git add (filename)', 'git commit -m "message here"' as well as instructions from here: https://help.github.com/en/github/importing-your-projects-to-github/adding-an-existing-project-to-github-using-the-command-line
+* Added files with `git status`, `git add (filename)`, `git commit -m "message here"` as well as instructions from here: https://help.github.com/en/github/importing-your-projects-to-github/adding-an-existing-project-to-github-using-the-command-line
+
+**Edit: Fixed some format errors.
